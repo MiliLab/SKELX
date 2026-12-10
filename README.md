@@ -1,15 +1,33 @@
-<h1 align="center">From Surface to Interior: Articulated Fine-Grained Body Modeling with Decoupled Skin and Skeleton</h1>
+<div align="center">
+
+<h2 align="center"><strong>From Surface to Interior: Articulated Fine-Grained Body Modeling with Decoupled Skin and Skeleton</strong></h2>
+<div align="center">
+<h5>
+<em>Duojie Chen<sup>1</sup>, Junhan Liu<sup>1</sup>, Wentao Jiang<sup>1</sup>, Zhiyi Yang<sup>1</sup>, Jing Zhang<sup>1</sup></em>
+<br><br>
+<sup>1</sup> School of Computer Science, Wuhan University, Wuhan, China
+</h5>
+</div>
+<h5 align="center">
+<img src="https://img.shields.io/badge/Status-Under_Review-orange" alt="Status: Under Review">
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-Version_TBD-blue" alt="Python: version to be determined"></a>
+</h5>
+
+<strong>SKEL-X is a parametric 3D human body model that combines an expressive outer skin with a fine-grained articulated skeleton. AnaForge provides 4,729 CT-registered skin–skeleton pairs for model learning and evaluation.</strong>
 
 <p align="center">
-  <strong>Duojie Chen, Junhan Liu, Wentao Jiang, Zhiyi Yang, Jing Zhang</strong><br>
-  School of Computer Science, Wuhan University, Wuhan, China
+  <a href="#-introduction">Introduction</a> | <a href="#-method-overview">Method</a> | <a href="#-anaforge-dataset">AnaForge</a> | <a href="#-results">Results</a> | <a href="#-release-status">Release Status</a> | <a href="#-citation">Citation</a>
 </p>
 
-**SKEL-X** is a parametric 3D human body model that combines an expressive outer skin with a fine-grained articulated skeleton. **AnaForge** is a dataset of 4,729 CT-registered skin–skeleton pairs used to learn and evaluate the model.
+</div>
 
-<p align="center">
-  <a href="#-introduction">Introduction</a> | <a href="#-method-overview">Method</a> | <a href="#-anaforge-dataset">AnaForge</a> | <a href="#-results">Results</a> | <a href="#-release-status">Release</a> | <a href="#-citation">Citation</a>
-</p>
+---
+
+## 📅 Release Status
+
+- Manuscript under review.
+- The paper describes a planned release of the SKEL-X model, registration and evaluation code, and AnaForge dataset through this repository. Links, installation instructions, pretrained resources, and reproducibility details will be added when available.
+- Dataset access and use will be subject to the applicable source-dataset licenses and terms.
 
 ---
 
@@ -73,10 +91,6 @@ Mean vertebral-center error is evaluated against CT-extracted centers over obser
 
 See the paper and supplementary material for protocols, baselines, and limitations.
 
-## 🚀 Release Status
-
-The paper describes a planned release of the SKEL-X model, registration and evaluation code, and AnaForge dataset through this repository. Links, installation instructions, pretrained resources, and reproducibility details will be added when available. Dataset access and use will be subject to the applicable source-dataset licenses and terms.
-
 ## ⭐ Citation
 
 If you find this work useful, please cite:
@@ -85,7 +99,7 @@ If you find this work useful, please cite:
 @unpublished{chen_skelx,
   title  = {From Surface to Interior: Articulated Fine-Grained Body Modeling with Decoupled Skin and Skeleton},
   author = {{Duojie Chen} and {Junhan Liu} and {Wentao Jiang} and {Zhiyi Yang} and {Jing Zhang}},
-  note   = {Manuscript}
+  note   = {Under review}
 }
 ```
 
