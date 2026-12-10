@@ -1,11 +1,15 @@
-# From Surface to Interior: Articulated Fine-Grained Body Modeling with Decoupled Skin and Skeleton
+<h1 align="center">From Surface to Interior: Articulated Fine-Grained Body Modeling with Decoupled Skin and Skeleton</h1>
 
-**Duojie Chen, Junhan Liu, Wentao Jiang, Zhiyi Yang, Jing Zhang**  
-School of Computer Science, Wuhan University, Wuhan, China
+<p align="center">
+  <strong>Duojie Chen, Junhan Liu, Wentao Jiang, Zhiyi Yang, Jing Zhang</strong><br>
+  School of Computer Science, Wuhan University, Wuhan, China
+</p>
 
 **SKEL-X** is a parametric 3D human body model that combines an expressive outer skin with a fine-grained articulated skeleton. **AnaForge** is a dataset of 4,729 CT-registered skin–skeleton pairs used to learn and evaluate the model.
 
-[Introduction](#-introduction) | [Method](#-method-overview) | [AnaForge](#-anaforge-dataset) | [Results](#-results) | [Release](#-release-status) | [Citation](#-citation)
+<p align="center">
+  <a href="#-introduction">Introduction</a> | <a href="#-method-overview">Method</a> | <a href="#-anaforge-dataset">AnaForge</a> | <a href="#-results">Results</a> | <a href="#-release-status">Release</a> | <a href="#-citation">Citation</a>
+</p>
 
 ---
 
@@ -80,7 +84,7 @@ If you find this work useful, please cite:
 ```bibtex
 @unpublished{chen_skelx,
   title  = {From Surface to Interior: Articulated Fine-Grained Body Modeling with Decoupled Skin and Skeleton},
-  author = {Chen, Duojie and Liu, Junhan and Jiang, Wentao and Yang, Zhiyi and Zhang, Jing},
+  author = {{Duojie Chen} and {Junhan Liu} and {Wentao Jiang} and {Zhiyi Yang} and {Jing Zhang}},
   note   = {Manuscript}
 }
 ```
